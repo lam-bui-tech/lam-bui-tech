@@ -1,8 +1,8 @@
 # Hi, I'm BUI VAN LAM 👋
 
-**Developer x AI** based in Việt Nam.
+**AI Engineer** based in Hanoi, Vietnam.
 
-I build AI-powered applications and study how to make them reliable: agents, evaluation, guardrails, and responsible AI.
+I build AI systems end to end: requirements, LLM agents and RAG, computer vision pipelines, and inference APIs deployed with Docker.
 
 ## 🔭 Selected projects
 
