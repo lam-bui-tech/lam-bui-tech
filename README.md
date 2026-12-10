@@ -25,7 +25,7 @@ I start from the real problem and the product value, then choose the technology.
 
 ## 🔭 Selected projects
 
-- **[ChargePilot](https://github.com/lam-bui-tech)**: AI agent and web app for EV charging scheduling. Built the resident and operator interfaces, a live 3D station map, and an end-to-end evaluation runner for the chat agent.
+- **ChargePilot** (AI20K team project, private): AI agent and web app for EV charging scheduling. Built the resident and operator interfaces, a live 3D station map, and an end-to-end evaluation runner for the chat agent.
 - **[AI Lecture Studio](https://github.com/lam-bui-tech/gen-slide-and-create-video)**: a Gemini-powered copilot that turns raw documents into structured slide outlines, with a canvas editor and Vietnamese neural TTS that exports synchronized 1080p video.
 - **[AI-Agent-for-Sales](https://github.com/lam-bui-tech/AI-Agent-for-Sales)**: multi-channel sales agent (Telegram, Zalo, Messenger) with RAG retrieval, lead qualification, and escalation to sales staff.
 - **[Weld-Vision](https://github.com/lam-bui-tech/Weld-Vision)**: weld seam quality inspection with a MobileNetV2 transfer-learning classifier (98.75% validation accuracy).
