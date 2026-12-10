@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm BUI VAN LAM 👋
 
-<!--
-**lam-bui-tech/lam-bui-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer x AI** based in Việt Nam.
 
-Here are some ideas to get you started:
+I build AI-powered applications and study how to make them reliable: agents, evaluation, guardrails, and responsible AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Selected projects
+
+- **[AI-Agent-for-Sales](https://github.com/lam-bui-tech/AI-Agent-for-Sales)**: multi-channel AI sales agent (Telegram, Zalo, Messenger) on OpenClaw, with a FastAPI service over MCP
+- **[gen-slide-and-create-video](https://github.com/lam-bui-tech/gen-slide-and-create-video)**: AI Lecture Studio, which turns slides and documents into narrated lecture videos
+- **[Smart-Health-IoT-System](https://github.com/lam-bui-tech/Smart-Health-IoT-System)**: IoT health monitoring with ESP32 sensors and deep-learning image screening
+- **[K5-Track1-Day23-2A202603400-BuiVanLam-AI-Product-Roadmap](https://github.com/lam-bui-tech/K5-Track1-Day23-2A202603400-BuiVanLam-AI-Product-Roadmap)**: AI product roadmap lab
+
+## 🛠️ Tech
+
+Python · FastAPI · JavaScript · Jupyter · Next.js · IoT (ESP32)
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lam--bui--tech-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lam-bui-tech/)
